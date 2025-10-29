@@ -92,6 +92,10 @@ public class ModMob extends TamableAnimal implements NeutralMob {
     @Override
     public void aiStep() {
         super.aiStep();
+
+		if(!this.level().isClientSide()) {
+			this.updatePersistentAnger((ServerLevel)this.level(), true);
+		}
     }
 
     @Override
@@ -262,3 +266,4 @@ public class ModMob extends TamableAnimal implements NeutralMob {
         return true;
     }
 }
+
