@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All rights reserved"
+[[mods]]
+modId="examplemod" 
+version="1.0.0"
+displayName="Example Mod"
+credits="" 
+authors="aquarius_playz" 
+
+description='''
+More info at the website.
+'''
+
